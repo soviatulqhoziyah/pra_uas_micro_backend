@@ -100,6 +100,7 @@ app.post('/products', async (req, res) => {
     success(res, 'Product created successfully', product);
 });
 
+
 //update produk
 app.put('/products/:id', async (req, res) => {
     const product = await Product.findByPk(req.params.id);
